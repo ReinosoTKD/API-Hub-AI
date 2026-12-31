@@ -1,0 +1,18 @@
+
+{
+  "name": "ai-hub-api",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Backend central de AI HUB",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node --watch index.js"
+  },
+  "dependencies": {
+    "@google/genai": "^3.12.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^5.1.0"
+  }
+}
